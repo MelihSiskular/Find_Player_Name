@@ -102,8 +102,7 @@ Find Player Name
 - Codable
 - Local JSON
 - Python data preparation
-- SF Symbols
-- Haptic feedback
+
 
 ---
 
